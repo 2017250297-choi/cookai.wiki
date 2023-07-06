@@ -47,6 +47,6 @@ class UserAvatarGetUploadURLView(APIView):
 <details>
 <summary>Image</summary>
 <div>
-<img src="https://github.com/2017250297-choi/cookai/assets/126032661/11a3f93f-1448-4e20-af36-b568badd8ac7">
+<img src="https://github.com/2017250297-choi/cookai/assets/126032661/c1b9f09a-917c-43f9-86db-01cd7118962c">
 </div>
 </details>
